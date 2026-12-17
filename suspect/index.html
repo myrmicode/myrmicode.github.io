@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suspect&nbsp;: enquêtes logiques</title>
+  <meta name="description" content="Suspect, le jeu d’enquêtes logiques : lis les indices, place les suspects et démasque le coupable. Gratuit sur iPhone, iPad et Android.">
+  <link rel="canonical" href="https://myrmicode.github.io/suspect/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://myrmicode.github.io/suspect/">
+  <meta property="og:title" content="Suspect&nbsp;: enquêtes logiques">
+  <meta property="og:description" content="Lis les indices, place les suspects et démasque le coupable. Gratuit sur iPhone, iPad et Android.">
+  <meta property="og:image" content="https://myrmicode.github.io/img/suspect-partage.jpg">
+  <link rel="icon" href="../img/suspect-icone.webp">
+  <script>
+    // Lien unique (bio TikTok) : chaque téléphone part directement vers son store.
+    // iPadOS se présente comme un Mac : on le reconnaît à son écran tactile.
+    (function () {
+      var ua = navigator.userAgent || '';
+      var ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var android = /Android/i.test(ua);
+      if (ios) location.replace('https://apps.apple.com/app/id6844571243');
+      else if (android) location.replace('https://play.google.com/store/apps/details?id=com.meninges.app');
+    })();
+  </script>
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      background: #f3ece2; color: #3b2a20; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 2.5rem;
+      max-width: 60rem; padding: 2.5rem 1.5rem; }
+    .shot { width: 270px; max-width: 80vw; height: auto; border-radius: 18px; box-shadow: 0 10px 30px rgba(59, 42, 32, .18); }
+    .info { max-width: 26rem; text-align: center; }
+    .icon { width: 88px; height: 88px; border-radius: 20px; box-shadow: 0 4px 12px rgba(59, 42, 32, .15); }
+    h1 { font-size: 2.3rem; margin: .7rem 0 .2rem; }
+    .tag { margin: 0 0 1.6rem; color: #6b5444; line-height: 1.45; }
+    .stores { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: .2rem .6rem; }
+    .stores a { display: inline-flex; border-radius: 10px; }
+    .stores a:focus-visible { outline: 3px solid #b8654a; outline-offset: 2px; }
+    /* Badges officiels : le badge Google contient déjà sa marge, d'où sa hauteur plus grande. */
+    .stores .apple { height: 48px; width: auto; }
+    .stores .google { height: 71px; width: auto; }
+    .qr { margin-top: 1.6rem; display: flex; align-items: center; justify-content: center; gap: 1rem; text-align: left; }
+    .qr img { width: 132px; height: 132px; border-radius: 10px; background: #fff; padding: 6px; }
+    .qr p { margin: 0; max-width: 11rem; color: #6b5444; font-size: .95rem; line-height: 1.4; }
+    footer { margin-top: 1.8rem; font-size: .9rem; }
+    footer a { color: #8a4a35; }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="shot" src="../img/suspect-capture.webp" width="540" height="960" alt="Une enquête de Suspect : le plan d’un navire et les indices des suspects">
+    <div class="info">
+      <img class="icon" src="../img/suspect-icone.webp" width="88" height="88" alt="">
+      <h1>Suspect</h1>
+      <p class="tag">Enquêtes logiques&nbsp;: lis les indices, place les suspects et démasque le coupable.<br>
+        <span lang="en">Logic mysteries: read the clues, place the suspects and unmask the culprit.</span></p>
+      <div class="stores">
+        <a href="https://apps.apple.com/app/id6844571243"><img class="apple" src="../img/badge-app-store-fr.svg" width="127" height="40" alt="Télécharger dans l’App Store"></a>
+        <a href="https://play.google.com/store/apps/details?id=com.meninges.app"><img class="google" src="../img/badge-google-play-fr.png" width="646" height="250" alt="Disponible sur Google Play"></a>
+      </div>
+      <div class="qr">
+        <img src="qr.svg" width="132" height="132" alt="QR code vers myrmicode.github.io/suspect">
+        <p>Scanne avec ton téléphone pour installer Suspect.<br><span lang="en">Scan with your phone to get Suspect.</span></p>
+      </div>
+      <footer><a href="../">Myrmydon Games</a> · <a href="https://myrmicode.github.io/meninges/legal/confidentialite.html">Confidentialité · Privacy</a></footer>
+    </div>
+  </main>
+</body>
+</html>
